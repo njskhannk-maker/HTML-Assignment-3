@@ -1,2 +1,2 @@
 # HTML-Assignment-3
-Registeration Form
+Registration Form
